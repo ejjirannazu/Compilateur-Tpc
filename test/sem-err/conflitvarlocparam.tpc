@@ -1,0 +1,4 @@
+// conflit entre la variable locale et le parametre
+int main(int naruto){
+    int naruto;
+}

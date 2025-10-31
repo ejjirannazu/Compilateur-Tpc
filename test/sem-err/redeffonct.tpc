@@ -1,0 +1,13 @@
+// redéfinition d'une fonction
+
+int main(void) { 
+    return 0; 
+    }
+
+int miquella(int malenia) { 
+    return 1; 
+}
+
+int miquella(int radhan) { 
+    return 1; 
+}

@@ -1,0 +1,9 @@
+// affecter une variable char a une variable int
+
+int main(void){
+    int radagon;
+    char marika;
+    radagon = marika;
+    marika = radagon;
+    return 0;
+}

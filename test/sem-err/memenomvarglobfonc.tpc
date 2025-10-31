@@ -1,0 +1,8 @@
+// kingdom utilisé comme variable globale et comme nom de fonction
+int kingdom;
+
+int main(void){
+
+}
+
+int kingdom(int shin){}

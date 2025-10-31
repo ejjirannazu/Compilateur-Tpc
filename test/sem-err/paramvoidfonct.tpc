@@ -1,0 +1,12 @@
+// fonction qui prend comme parametre un void
+
+int john(int seraphina){
+
+}
+
+void blyke(int remi){}
+
+int main(void){
+    int unordinary;
+    unordinary = john(blyke(unordinary));
+}

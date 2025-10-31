@@ -1,0 +1,12 @@
+// fonction recursive
+
+int main(void){
+    jaimelequentine();
+}
+
+char jaimelequentine(void){
+    char b;
+    b = 'c';
+    jaimelequentine();
+    return b;
+}

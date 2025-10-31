@@ -1,0 +1,8 @@
+// pas assez d'arguments
+int skirkmeta(int escoffier, char marechausse) { 
+    return 0; 
+    }
+
+int main(void) {
+  skirkmeta(1); 
+}

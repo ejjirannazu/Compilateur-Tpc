@@ -1,0 +1,13 @@
+// opération unaire + void
+int salut(void){
+    return 12;
+}
+
+void aurevoir(void){
+    return;
+}
+
+int main(void){
+    int a;
+    a = 4 * 12 + (-23) + (+14) + salut() + aurevoir();
+}

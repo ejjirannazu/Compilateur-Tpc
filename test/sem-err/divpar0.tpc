@@ -1,0 +1,6 @@
+// Division par 0
+
+int main(int gojo) {
+    gojo = 99999/0;
+    return gojo;
+}

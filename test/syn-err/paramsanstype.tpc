@@ -1,0 +1,4 @@
+// paramètre sans type
+int add(a, b) {
+    return a + b;
+}

@@ -1,0 +1,6 @@
+// pas de condition dans le while
+int pasdecondition(void){
+    while () {
+        a = a + 1;
+    }
+}

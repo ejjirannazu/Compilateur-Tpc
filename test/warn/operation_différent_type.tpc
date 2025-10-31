@@ -1,0 +1,8 @@
+// opération entre des types différents
+int main(void){
+    int bibidi;
+    int babidi;
+    char boo;
+    babidi = bibidi + boo;
+    return 0;
+}

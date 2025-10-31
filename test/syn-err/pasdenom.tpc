@@ -1,0 +1,4 @@
+// pas de nom dans la fonction
+int (void) {
+    return 0;
+}

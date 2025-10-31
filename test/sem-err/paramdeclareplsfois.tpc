@@ -1,0 +1,4 @@
+// parametre déclaré plusieurs fois (avec un type différent ou non)
+int main(int a, char a) {
+  return 0;
+}

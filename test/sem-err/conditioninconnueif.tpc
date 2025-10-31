@@ -1,0 +1,20 @@
+// condition inconnue dans le if
+
+int main(void){
+    if(maleniabattue){
+        return 1;
+    }
+    else{
+        return 0;
+    }
+}
+
+int Dragonborn(void){
+    char skyrim;
+    if(skyrim){
+        return 1;
+    }
+    else{
+        return 0;
+    }
+}

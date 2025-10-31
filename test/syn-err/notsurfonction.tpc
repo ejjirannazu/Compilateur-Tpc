@@ -1,0 +1,5 @@
+// not sur une fonction
+
+!int commentaire(void){
+    int a;
+}

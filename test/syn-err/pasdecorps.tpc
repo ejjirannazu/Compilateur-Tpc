@@ -1,0 +1,8 @@
+// else sans if 
+int pasdecorps(void){
+    if (a > 0)
+        v = 3;
+    b = 6;
+    else 
+        d=7;
+}

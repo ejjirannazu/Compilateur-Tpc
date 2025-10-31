@@ -1,0 +1,4 @@
+// manque une variable/valeur
+int ilmanqueuntruclanon(void){
+    a = b + ;
+}

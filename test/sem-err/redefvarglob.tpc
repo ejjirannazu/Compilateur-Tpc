@@ -1,0 +1,5 @@
+// redéfinition de variable globale
+int x;
+char x;
+
+int main(void){}

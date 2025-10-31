@@ -1,0 +1,9 @@
+// la fonction return un truc alors qu'elle a comme type void
+
+int main(void){
+
+}
+
+void eristano(int plusdepc) {
+  return plusdepc; 
+}

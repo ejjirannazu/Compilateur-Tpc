@@ -1,0 +1,5 @@
+// 2 variables locales avec le meme nom
+int main(void) {
+  int x;
+  char x;
+}

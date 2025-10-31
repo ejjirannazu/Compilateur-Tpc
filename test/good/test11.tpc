@@ -1,0 +1,13 @@
+int demoiselle;
+
+int message(char salut, int coucou){
+    return 4 + coucou;
+}
+
+
+int main(void){
+    char hey;
+    static int messieurs;
+    int messire;
+    return demoiselle + message(hey, messire) + messieurs;
+}

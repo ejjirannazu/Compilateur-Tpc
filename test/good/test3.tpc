@@ -1,0 +1,37 @@
+int x, y;
+
+void reset(void) {
+    x = 0;
+    y = 0;
+}
+
+char klein_moretti(char start) {
+    static char compteur;
+    return start + compteur;
+}
+
+int main(void) {
+    char c;
+    int i;
+    int somme;
+    char tmp;
+    c = 'A';
+    i = 0;
+    somme = 0;
+    i = 43728947/47328;
+    reset();
+
+    while (i < 5) {
+        tmp = klein_moretti(c);
+        c = c + tmp;
+        i = i + 1;
+    }
+
+    if (somme > 400) {
+        c = 'Z';
+        x = somme;
+    } else {
+        y = somme;
+    }
+    return somme;
+}

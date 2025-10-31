@@ -1,0 +1,4 @@
+// pas de parametre
+int pasdeparametre() {
+    return 0;
+}

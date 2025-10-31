@@ -1,0 +1,10 @@
+// void dans une condition
+
+void chaiseikea(void){
+}
+
+int main(void){
+    if(chaiseikea()){
+        return 1;
+    }
+}

@@ -1,0 +1,6 @@
+// parenthese pas fermé
+int ATTENTION_RIRI(void){
+    if (a == 500 {
+        b = 10;
+    }
+}

@@ -1,0 +1,4 @@
+// initialisé et affecté une valeur en meme temps
+int omg(void){
+    int a = 10;
+}

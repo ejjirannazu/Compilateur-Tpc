@@ -1,0 +1,7 @@
+// variable static global
+
+static int a;
+
+int dress_to_impress(int fefe){
+    a = b + 5;
+}

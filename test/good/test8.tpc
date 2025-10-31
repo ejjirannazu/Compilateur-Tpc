@@ -1,0 +1,21 @@
+// return un char dans une fonction qui est censé return int
+
+int main(void) {
+    int a;
+    int b;
+    static int val;
+
+    a = 12;
+    val = val + 1;
+    b = a % 12;
+    a = !(b>3);
+}
+
+int f(int x) {
+    char z;
+    z = 'A';
+    if (x > 10) {
+        z = 'B';
+    }
+    return z;
+}

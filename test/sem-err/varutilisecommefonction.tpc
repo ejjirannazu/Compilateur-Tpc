@@ -1,0 +1,6 @@
+// variable utilisé comme une fonction
+
+int main(void){
+    int chuiki;
+    chuiki();
+}

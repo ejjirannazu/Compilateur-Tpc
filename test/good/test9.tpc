@@ -1,0 +1,21 @@
+// not + return dans un void
+
+int a;
+
+int main(void){
+    not();
+    return a;
+}
+
+void not(void){
+    int a;
+    a=0;
+    if(!a){
+        a=2;
+        return;
+    }
+    else{
+        a = 3;
+    }
+    return;
+}

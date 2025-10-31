@@ -1,0 +1,5 @@
+// associer un int a putint
+int main(void){
+    int a;
+    a = putint(a);
+}

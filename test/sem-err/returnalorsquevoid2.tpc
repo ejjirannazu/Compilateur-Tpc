@@ -1,0 +1,7 @@
+// une fonction qui est de type void retourne une valeur
+
+int main(void){}
+
+void xinxiaosupp(void) {
+  return 5;
+}

@@ -1,0 +1,53 @@
+int globalX;
+int globalY;
+char globalC;
+
+int compare(int a, int b) {
+    int result;
+    if (a >= b && a <= 100) {
+        result = 1;
+    } 
+    if (a <= b || b >= 200) {
+        result = 2;
+    } else {
+        result = 0;
+    }
+    return result;
+}
+
+void afficherMessage(char c) {
+    if (c >= 'a' && c <= 'z') {
+        globalC = c;
+    } else if (c >= 'A' && c <= 'Z') {
+        globalC = c;
+    } else {
+        globalC = '?';
+    }
+}
+
+int main(void) {
+    int a;
+    int b;
+    int resultat;
+    char car;
+
+    a = 50;
+    b = 150;
+    car = 'K';
+
+    resultat = compare(a, b);
+    afficherMessage(car);
+
+    if (resultat == 1) {
+        globalX = a;
+        globalY = b;
+    } else if (resultat == 2) {
+        globalX = b;
+        globalY = a;
+    } else {
+        globalX = 0;
+        globalY = 0;
+    }
+
+    return 0;
+}

@@ -1,0 +1,4 @@
+// la variable x n'est pas déclaré (donc l'affectation renvoie une erreur sémantique)
+int main(void) {
+  x = 42;
+}

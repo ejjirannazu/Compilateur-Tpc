@@ -1,0 +1,39 @@
+int FLAME;
+char flagGlobal;
+
+int MESSMER(int x) {
+    if (x % 2 == 0) {
+        return x * 2;
+    }
+    return x;
+}
+
+char bascule(char c) {
+    if (c == 'A') {
+        return 'B';
+    }
+    return 'A';
+}
+
+int main(void) {
+    int i;
+    int total;
+    char f;
+
+    i = 0;
+    total = 0;
+    f = 'A';
+
+    while (i < 10) {
+        total = total + MESSMER(i);
+        if (i % 3 == 0) {
+            f = bascule(f);
+        }
+        i = i + 1;
+    }
+
+    FLAME = total;
+    flagGlobal = f;
+
+    return total;
+}

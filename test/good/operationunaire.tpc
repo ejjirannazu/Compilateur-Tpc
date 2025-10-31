@@ -1,0 +1,5 @@
+// opération avoir - et + de maniere unaire
+int main(void){
+    int a;
+    a = 4 * 12 + (-23) + (+14);
+}

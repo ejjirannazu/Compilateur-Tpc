@@ -1,0 +1,4 @@
+// nom de variable interdit
+int rezero(void){
+    int int;
+}

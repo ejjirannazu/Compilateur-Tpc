@@ -1,0 +1,4 @@
+// le main ne renvoie pas de int
+char main(void){
+
+}

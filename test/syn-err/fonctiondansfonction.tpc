@@ -1,0 +1,7 @@
+// fonction dans une fonction
+
+int mainomen(void){
+    int mainraze(void){
+        int haven;
+    }
+}

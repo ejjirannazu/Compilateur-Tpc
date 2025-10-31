@@ -1,0 +1,40 @@
+int g1, g2;
+
+void ririmiaou(void) {
+    static int cookie;
+    cookie = cookie + 1;
+    g1 = cookie * 3;
+}
+
+int moustache(int x, int y) {
+    int local;
+    local = x + y;
+    if (local > 10) {
+        return local - 2;
+    }
+    return local + 1;
+}
+
+int main(void) {
+    int a;
+    int b;
+    int res1;
+    int res2;
+    char c;
+    char d;
+
+    a = 5;
+    b = 7;
+    c = 'C';
+
+    ririmiaou();
+    res1 = moustache(a, b);
+    res2 = moustache(g1, b);
+    g2 = res1 + res2;
+
+    if (g2 > 30) {
+        d = 'X';
+        a = a + b;
+    }
+    return g2;
+}

@@ -1,0 +1,7 @@
+// essaye d'utiliser getchar, getint, purchar ou putint alors qu'elles sont déjà définis
+
+int main(void){
+    int getchar;
+    getchar = 2;
+    return 1;
+}

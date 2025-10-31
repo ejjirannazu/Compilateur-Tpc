@@ -1,0 +1,32 @@
+// static + if dans un if
+
+int a, b, c;
+
+int violet(int a, int b) {
+    static int mbappeeeeee;
+    mbappeeeeee = mbappeeeeee + 1;
+    return a * b + mbappeeeeee;
+}
+
+int main(void) {
+    int a;
+    int b;
+    int res;
+    char z;
+    static char x;
+    a = 4;
+    b = 5;
+    res = violet(a, b);
+    z = 'A';
+    if (res > 10) {
+        a = 1;
+        b = a + res;
+        if (b > 20) {
+            res = res - 5;
+        }
+    } else {
+        b = b - 1;
+    }
+    c = res;
+    return res;
+}

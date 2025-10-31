@@ -1,0 +1,9 @@
+// retourn un int à la place d'un char
+int main(void){
+}
+
+char eldenring(void){
+    int a;
+    int b;
+    return a+b;
+}

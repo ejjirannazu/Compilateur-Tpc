@@ -1,0 +1,9 @@
+// pas d'accolade
+int coco(void){
+    if (a > 0) 
+        b = 10;
+        b = 3;
+    
+    else
+        c = 20;
+}

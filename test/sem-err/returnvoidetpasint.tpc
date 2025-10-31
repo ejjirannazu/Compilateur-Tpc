@@ -1,0 +1,19 @@
+// fonction qui return un void au lieu d'un int
+
+int coucou;
+
+int john(int seraphina){
+}
+
+void blyke(int remi){
+    remi = john;
+}
+
+int main(void){
+    int unordinary;
+    unordinary = blyke(unordinary);
+}
+
+char faker(void){
+    int unordinary;
+}

@@ -1,0 +1,8 @@
+// trop d'arguments
+int neuvillette(void) { 
+    return 0; 
+    }
+
+int main(void) {
+  neuvillette(1);
+}

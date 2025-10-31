@@ -1,0 +1,6 @@
+// main définit en tant que variable global et pas en tant que fonction
+int main;
+
+int ryad(int younes){
+
+}

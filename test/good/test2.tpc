@@ -1,0 +1,36 @@
+// static + while + appel de fonction
+
+char dernierCar;
+int total;
+
+void koulibaly(char c) {
+    static char memoire;
+    memoire = c;
+    dernierCar = memoire;
+}
+
+int ajoute(int x) {
+    static int s;
+    s = s + x;
+    return s;
+}
+
+int graouuu(int n) {
+    int res;
+    int i;
+    res = 0;
+    i = 0;
+    while (i < n) {
+        res = ajoute(i);
+        i = i + 1;
+    }
+    koulibaly('Z');
+    return res;
+}
+
+int main(void) {
+    int val;
+    val = graouuu(5);
+    total = val;
+    return val;
+}
